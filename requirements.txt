@@ -1,0 +1,9 @@
+torch
+transformers>=4.51.3,<5.0.0
+accelerate
+numpy
+scipy
+librosa
+soundfile
+gradio>=4.0
+pydub
